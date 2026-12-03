@@ -1,11 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta http-equiv="refresh" content="0;url=https://www.linkedin.com/in/arvind-jat"/>
-  <title>Redirecting...</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>arvind jat</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #000000;
+    --ink: #eef3ff;
+    --glow: 52, 78, 190;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html { height: 100%; scroll-padding-top: env(safe-area-inset-top, 0px); }
+  *, *::before, *::after { box-sizing: inherit; }
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  main { min-height: 100vh; padding: 43vh 0 12vh 8vw; }
+  p { margin: 0 0 1.6em; }
+  .gap { margin-top: 2em; }
+  .tight { margin-bottom: .15em; }
+  a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover, a:focus-visible { border-bottom-color: currentColor; outline: none; }
+  #trail {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 10;
+  }
+  @media (max-width: 600px) { main { padding-left: 10vw; padding-top: 37vh; } }
+
+  .mail { font-size: 14px; font-weight: 300; color: #7fb0ff; }
+  .mail a { color: inherit; }
+  .thin { font-weight: 300; }
+  .thin a { border-bottom: 1px solid currentColor; }
+  /* ---- 3D street ---- */
+  body { transition: background-color .6s, color .6s; }
+  main { position: relative; }
+  /* small, sits in the empty space above the text; the text stays where it was */
+  main { --sw: min(400px, 82vw, 52vh); padding-top: max(16px, calc(48vh - var(--sw) / 1.85 - 20px)); }
+  .scene { width: var(--sw); margin: 0 0 20px -6px; }
+  #stage { position: relative; width: 100%; aspect-ratio: 1.85; }
+  #stage canvas { position: static; display: block; width: 100%; height: 100%; z-index: auto;
+    pointer-events: auto; touch-action: pan-y; cursor: default; }
+  #bubble { position: absolute; transform: translate(-50%, -100%); margin-top: -7px; padding: 4px 12px;
+    background: #fff; color: #111; border: 1.5px solid #1d2233; border-radius: 999px;
+    font-size: 12px; font-weight: 700; white-space: nowrap; pointer-events: none; }
+  #bubble::after { content: ""; position: absolute; left: 50%; bottom: -5px; width: 7px; height: 7px;
+    background: #fff; border: solid #1d2233; border-width: 0 1.5px 1.5px 0; transform: translateX(-50%) rotate(45deg); }
+  #bubble[hidden] { display: none; }
+  /* keyboard controls: hidden until focused */
+  #controls button { position: absolute; left: 0; bottom: 0; opacity: 0; pointer-events: none; font: inherit; font-size: 13px; }
+  #controls button:focus-visible { opacity: 1; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @media (max-width: 600px) { main { padding-top: max(16px, calc(42vh - var(--sw) / 1.85 - 20px)); } }
+
+  /* ---- page texture: uniform paper grain ---- */
+  :root {
+    --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 -.4'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
+    --tex-op: .09;
+    --tex-blend: screen;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: 9; pointer-events: none;
+    background-image: var(--grain);
+    background-size: 240px 240px;
+    opacity: var(--tex-op); mix-blend-mode: var(--tex-blend); filter: invert(1);
+    transition: opacity .6s;
+  }
+  main { z-index: 11; }
+
+  /* ---- navy colour: background only, text stays normal ---- */
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: 8; pointer-events: none;
+    background:
+      radial-gradient(ellipse 58vmax 36vmax at 100% 100%, rgba(var(--glow), .26), transparent 70%),
+      radial-gradient(ellipse 26vmax 46vmax at 86% 108%, rgba(var(--glow), .18), transparent 70%),
+      radial-gradient(ellipse 24vmax 15vmax at 68% 97%, rgba(var(--glow), .10), transparent 70%),
+      radial-gradient(ellipse 12vmax 20vmax at 100% 72%, rgba(var(--glow), .10), transparent 70%),
+      radial-gradient(ellipse 40vmax 22vmax at 0% 0%, rgba(var(--glow), .14), transparent 70%),
+      radial-gradient(ellipse 14vmax 30vmax at 5% 20%, rgba(var(--glow), .08), transparent 70%),
+      radial-gradient(ellipse 20vmax 10vmax at 24% -2%, rgba(var(--glow), .07), transparent 70%);
+  }
+  ::selection { background: #3b52b5; color: #fff; }
+</style>
+<link rel="icon" type="image/png" sizes="128x128" href="https://static.wixstatic.com/media/09e79b_cd911e0578dd4284866363c44a6bc6ca~mv2.png/v1/fill/w_128,h_128,al_c,q_90,enc_auto/blue_gradient_dark.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://static.wixstatic.com/media/09e79b_cd911e0578dd4284866363c44a6bc6ca~mv2.png/v1/fill/w_180,h_180,al_c,q_90,enc_auto/blue_gradient_dark.png">
+<meta name="theme-color" content="#070c22">
+<meta name="description" content="arvind jat, president @ CET">
+<meta property="og:type" content="website">
+<meta property="og:title" content="arvind jat">
+<meta property="og:description" content="president @ CET">
+<meta property="og:image" content="https://static.wixstatic.com/media/09e79b_cd911e0578dd4284866363c44a6bc6ca~mv2.png/v1/fill/w_1200,h_630,al_c,q_80,enc_auto/blue_gradient_dark.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="arvind jat">
+<meta name="twitter:image" content="https://static.wixstatic.com/media/09e79b_cd911e0578dd4284866363c44a6bc6ca~mv2.png/v1/fill/w_1200,h_630,al_c,q_80,enc_auto/blue_gradient_dark.jpg">
 </head>
 <body>
-  <script>window.location.replace('https://www.linkedin.com/in/arvind-jat');</script>
+<canvas id="trail" aria-hidden="true"></canvas>
+<main>
+  <div class="scene" id="scene" aria-hidden="true">
+    <div id="stage"></div>
+    
+  </div>
+  <p class="tight">arvind jat</p>
+  <p class="tight">president @ <a href="https://centreofemergingtechnology.netlify.app">CET</a></p>
+  <p>founder: <a href="https://ibsaud.netlify.app/" title="IBSAUD – International Bureau for Scientific Advancement &amp; Universal Development">ibsaud</a> (prev.), [Stealth]</p>
+
+  <p class="gap tight mail"><a href="mailto:ct.arvindjat@gmail.com">[ct.arvindjat@gmail.com]</a></p>
+  <p class="mail"><a href="mailto:cet@careercollegeindia.com">[cet@careercollegeindia.com]</a></p>
+
+  <p class="gap thin"><a href="https://www.linkedin.com/in/arvind-jat">linkedin</a>, <a href="https://substack-url.substack.com/">substack</a></p>
+</main>
+
 </body>
 </html>
